@@ -1,0 +1,54 @@
+/* body {
+  display: flex;
+  justify-content: center;
+} */
+.container {
+  background-color: rgb(68, 190, 190);
+  width: 720px;
+  padding: 20px;
+}
+
+form {
+  background-color: white;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  background-color: orangered;
+  padding: 5px 10px;
+  color: white;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+label {
+  width: 90px;
+}
+input[type="text"],
+input[type="email"] {
+  height: 22px;
+  width: 420px;
+}
+.hobbies {
+  align-items: flex-start;
+}
+
+.hobby-col {
+  margin-right: 20px;
+}
+
+.buttons {
+  text-align: left;
+  margin-top: 20px;
+  margin-left: 11%;
+}
+
+.buttons input {
+  width: 120px;
+  height: 30px;
+}

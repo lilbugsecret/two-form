@@ -1,0 +1,39 @@
+.container {
+  box-sizing: border-box;
+}
+form {
+  background-color: yellow;
+  padding: 15px 10px;
+}
+h2 {
+  padding: 0;
+  background-color: aquamarine;
+  color: blue;
+}
+.row-2 {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+label {
+  width: 90px;
+}
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="tel"] {
+  width: 320px;
+  height: 30px;
+}
+.buttons {
+  margin-left: 13%;
+}
+.buttons input {
+  width: 120px;
+  height: 30px;
+}
+textarea {
+  width: 320px;
+  height: 100px;
+}
